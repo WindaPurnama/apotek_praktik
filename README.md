@@ -1,5 +1,5 @@
-﻿# apotek_praktik
-Berikut adalah rangkuman lengkap yang menggabungkan penjelasan menyeluruh tentang **Apotek Sehat** beserta rincian poin-poin dari setiap teknologi yang digunakan:
+﻿# apotek_native
+#### APOTEK SEHAT
 
 ### 1. Deskripsi Aplikasi
 
