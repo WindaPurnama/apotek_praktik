@@ -3,7 +3,7 @@ Berikut adalah rangkuman lengkap yang menggabungkan penjelasan menyeluruh tentan
 
 ### 1. Deskripsi Aplikasi
 
-* Sistem informasi berbasis web (*web-based management system*) untuk membantu pengelolaan operasional harian apotek secara terkomputerisasi.
+Sistem informasi berbasis web (*web-based management system*) untuk membantu pengelolaan operasional harian apotek secara terkomputerisasi.
 
 ### 2. Teknologi yang Digunakan
 
