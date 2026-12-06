@@ -4,7 +4,7 @@
 
 ### 1. Deskripsi Aplikasi
 
-Sistem informasi berbasis web (*web-based management system*) untuk membantu pengelolaan operasional harian apotek secara terkomputerisasi.
+Sistem informasi berbasis web (web-based management system) untuk membantu pengelolaan operasional harian apotek secara terkomputerisasi.
 
 ### 2. Teknologi yang Digunakan
 
@@ -15,7 +15,7 @@ Sistem informasi berbasis web (*web-based management system*) untuk membantu pen
 
 * **MySQL (via phpMyAdmin):**
 * Sistem manajemen database relasional yang berfungsi sebagai "gudang penyimpanan" data utama.
-* Menyimpan seluruh informasi tabel, seperti data kategori obat dan detail obat, lengkap dengan aturan relasi (*Foreign Key*) untuk menjaga integritas data.
+* Menyimpan seluruh informasi tabel, seperti data kategori obat dan detail obat, lengkap dengan aturan relasi (Foreign Key) untuk menjaga integritas data.
 
 
 * **HTML5:**
@@ -32,7 +32,7 @@ Sistem informasi berbasis web (*web-based management system*) untuk membantu pen
 ### 3. Fitur Utama
 
 * **Dashboard Interaktif:** Menampilkan ringkasan total kategori dan total jenis obat secara *real-time*.
-* **Manajemen Kategori Obat:** Tambah, lihat, edit, dan hapus kategori dengan pengaman relasi data (*ON DELETE RESTRICT*).
+* **Manajemen Kategori Obat:** Tambah, lihat, edit, dan hapus kategori dengan pengaman relasi data (ON DELETE RESTRICT).
 * **Manajemen Data Obat:** Kelola data obat (kode, nama, kategori, harga Rupiah, dan stok) yang terhubung langsung dengan tabel kategori.
 
 ### 4. Struktur Folder Proyek
@@ -72,5 +72,5 @@ apotek-sehat/
 ### 6. Tujuan Pembuatan
 
 * Sebagai media pembelajaran praktikum pemrograman web PHP Native dan MySQL.
-* Menerapkan keamanan dasar web seperti pencegahan *SQL Injection* (*Prepared Statements*).
-* Memahami implementasi relasi antar tabel database (*Foreign Key*).
+* Menerapkan keamanan dasar web seperti pencegahan *SQL Injection* (Prepared Statements).
+* Memahami implementasi relasi antar tabel database (Foreign Key).
